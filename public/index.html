@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Badam Satti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login">
+    <input id="name" placeholder="Your name">
+    <button id="join">Join</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <div class="header">
+      <h1 id="player-name-display"></h1>
+      <h2 id="turn">Waiting for players</h2>
+    </div>
+
+    <div id="table" class="table"></div>
+
+    <h3>Your Hand</h3>
+    <div id="hand" class="hand"></div>
+
+    <button id="pass">Pass</button>
+
+    <h3>Leaderboard</h3>
+    <ul id="leaderboard"></ul>
+
+    <button id="start">Start Game</button>
+
+    <div id="chat-container">
+      <div id="chat-messages"></div>
+      <div id="chat-controls">
+        <input id="chat-input" placeholder="Type a message..." autocomplete="off">
+        <button id="emoji-btn">😀</button>
+        <button id="send-chat">Send</button>
+      </div>
+      <div id="emoji-picker" class="hidden">
+        <span class="emoji-item">😀</span>
+        <span class="emoji-item">😂</span>
+        <span class="emoji-item">😍</span>
+        <span class="emoji-item">😎</span>
+        <span class="emoji-item">😭</span>
+        <span class="emoji-item">😡</span>
+        <span class="emoji-item">👍</span>
+        <span class="emoji-item">👎</span>
+        <span class="emoji-item">🎉</span>
+        <span class="emoji-item">❤️</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
